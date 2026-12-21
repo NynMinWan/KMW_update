@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.21.6",
-  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.6/KMW.exe",
-  "sha256": "d21d9c243ee90309d28b3bab8c90cb859b4a360a13f061c5d4d7de3ee264e7e5",
-  "notes": "Kiem tra du Content-Length & chu ky PKG PyInstaller, tu thu lai 3 lan, tao .bak an toan."
+  "version": "2026.12.21.7",
+  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.7/KMW.exe",
+  "sha256": "205ff19aafe2683ddb7e31ad0412a64c83b31ae47077ab645295b0a6f7c3443d",
+  "notes": "Them thanh tien do % va dung luong MB theo thoi gian thuc khi tai ban cap nhat."
 }
