@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.21.8",
-  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.8/KMW.exe",
-  "sha256": "f7c883a272dd2dbb999886ff0eed6f1fa9285c0ade66eddae577eeaec4b293f5",
-  "notes": "Toi uu hieu nang APK v1.3 & giao dien remote_ui.html het giat lag tren dien thoai."
+  "version": "2026.12.21.9",
+  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.9/KMW.exe",
+  "sha256": "2668f3b0698c6465cdb5a789bdbe5eaeef9cfb5ade8817e0a333b662720bdf4f",
+  "notes": "An hoan toan cua so CMD khi cap nhat (wscript.exe), hien thi phien ban APK v1.4 & PC v2026.12.21.9 + tien do % tren dien thoai."
 }
