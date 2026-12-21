@@ -1,6 +1,10 @@
 {
-  "version": "2026.12.21.17",
-  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.17/KMW.exe",
-  "sha256": "e976ae07b8068f9653a2c6ffc5a9e1f7e136fc727dfacb9242c8c1d164480077",
-  "notes": "Tu dong tao Link 4G Cloudflare va gui vao LINK TB (DT) khi bat MO CUNG WIN ma chua thay APK ket noi."
+  "version": "2026.12.21.18",
+  "apk_version": "1.6",
+  "apk_version_code": 7,
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.18/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.18/KMW_Remote.apk",
+  "sha256": "bd4156d7c4167a35005146951732e445eca55997078cac6d2b99b91f3c3e094b",
+  "apk_sha256": "04de9c041eca458283268b5f470c00e0f1629cbdbccecabdef398d61c7918dbe",
+  "notes": "Tu dong dong bo Link 4G ma hoa dau-cuoi (ntfy.sh) giua PC v2026.12.21.18 va APK v1.6."
 }
