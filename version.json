@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.21.14",
-  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.14/KMW.exe",
-  "sha256": "5386854b3fa6e23ef15642583db592ba427dbe654a9e06e777ea95b6e387bff5",
-  "notes": "Uu tien gui thong bao qua APK truoc, fallback sang Google Chat khi APK khong hoat dong."
+  "version": "2026.12.21.15",
+  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.15/KMW.exe",
+  "sha256": "08af5fdb34bca8113c527a7c7cc96caec2d761e19888576bd2006a8bf64e8542",
+  "notes": "Thong bao toast Snackbar gon 1 dong tren bottom dock (pointer-events: none) + nut TAT: ON do noi bat."
 }
