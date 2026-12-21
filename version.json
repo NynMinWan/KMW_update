@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.21.13",
-  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.13/KMW.exe",
-  "sha256": "58abddd66f4f0c28343d4ea593fee2628a8ca61331cb13fe4076befbb2212c36",
-  "notes": "Them thao tac luot trai/phai doi tab tren dien thoai, tu dong cuon thanh tab."
+  "version": "2026.12.21.14",
+  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.14/KMW.exe",
+  "sha256": "5386854b3fa6e23ef15642583db592ba427dbe654a9e06e777ea95b6e387bff5",
+  "notes": "Uu tien gui thong bao qua APK truoc, fallback sang Google Chat khi APK khong hoat dong."
 }
