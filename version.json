@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.21.12",
-  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.12/KMW.exe",
-  "sha256": "5a7ca751bd2105414fba25ca328684829a8a062eeb883831b23365f3f686f0d2",
-  "notes": "Fix loi dang nhap ma PIN tren dien thoai khi URL chua PIN cu sai."
+  "version": "2026.12.21.13",
+  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.13/KMW.exe",
+  "sha256": "58abddd66f4f0c28343d4ea593fee2628a8ca61331cb13fe4076befbb2212c36",
+  "notes": "Them thao tac luot trai/phai doi tab tren dien thoai, tu dong cuon thanh tab."
 }
