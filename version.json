@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.21.4",
-  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.4/KMW.exe",
-  "sha256": "228774927220a1c5f9c3f5603f6ec9db402018e06a6477bdb1acd45c81a47304",
-  "notes": "Nang cap hop thoai xac nhan & thong bao dark-gold thay the alert/confirm trinh duyet."
+  "version": "2026.12.21.5",
+  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.5/KMW.exe",
+  "sha256": "891e6e0dd2b5b60df18c787f157932d08ab1a19f5bd4c15652b307d58a9cf684",
+  "notes": "Fix cache 5 phut GitHub CDN khi kiem tra ban moi (realtime), giu hop thoai xac nhan dark-gold."
 }
