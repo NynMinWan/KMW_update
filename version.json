@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.21.15",
-  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.15/KMW.exe",
-  "sha256": "08af5fdb34bca8113c527a7c7cc96caec2d761e19888576bd2006a8bf64e8542",
-  "notes": "Thong bao toast Snackbar gon 1 dong tren bottom dock (pointer-events: none) + nut TAT: ON do noi bat."
+  "version": "2026.12.21.16",
+  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.16/KMW.exe",
+  "sha256": "2dc89c4b31f8c221f8ab1ce1d41fbb576fbf367b83902212958557f2dd446588",
+  "notes": "Them nut MO CUNG WIN (ON/OFF) tren ca PC va dien thoai."
 }
