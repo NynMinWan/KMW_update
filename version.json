@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.21.19",
+  "version": "2026.12.21.20",
   "apk_version": "1.9",
   "apk_version_code": 10,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.19/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.19/KMW_Remote.apk",
-  "sha256": "562b3d3499ddeda9ad2f7d42be954c24aaff8749d4e063a99732e735f205516f",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.20/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.20/KMW_Remote.apk",
+  "sha256": "3edc72c8e697816a68d1bf2bc48613a13fff472a662444d264684c80bd67c86a",
   "apk_sha256": "1390633802223f95d7d42f36006d4801650c8a47afa8f8406ef12afcdbf64eea",
-  "notes": "Them nut TAT APP (PC & DT): tat han KMW.exe, cloudflared.exe va dung chay ngam + dong APK."
+  "notes": "Fix icon SVG va giao dien nut TAT APP (PC & DT)."
 }
