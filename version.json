@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.21.3",
-  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.3/KMW.exe",
-  "sha256": "09bcbf446b42f7b487858bf7cd6ba1d345f8362639595f31813d5088715bb88e",
-  "notes": "Fix HTTP 403 rate limit GitHub API khi cap nhat, sua giao dien bao cao tren dien thoai, ho tro thong bao nen Android."
+  "version": "2026.12.21.4",
+  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.4/KMW.exe",
+  "sha256": "228774927220a1c5f9c3f5603f6ec9db402018e06a6477bdb1acd45c81a47304",
+  "notes": "Nang cap hop thoai xac nhan & thong bao dark-gold thay the alert/confirm trinh duyet."
 }
