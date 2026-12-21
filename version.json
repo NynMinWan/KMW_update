@@ -1,10 +1,10 @@
 {
   "version": "2026.12.21.18",
-  "apk_version": "1.6",
-  "apk_version_code": 7,
+  "apk_version": "1.7",
+  "apk_version_code": 8,
   "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.18/KMW.exe",
   "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.21.18/KMW_Remote.apk",
   "sha256": "bd4156d7c4167a35005146951732e445eca55997078cac6d2b99b91f3c3e094b",
-  "apk_sha256": "04de9c041eca458283268b5f470c00e0f1629cbdbccecabdef398d61c7918dbe",
-  "notes": "Tu dong dong bo Link 4G ma hoa dau-cuoi (ntfy.sh) giua PC v2026.12.21.18 va APK v1.6."
+  "apk_sha256": "b112b7a5e5dfc1161973b6777cb71510076abe94ae606e516f524c65ab33a469",
+  "notes": "PC v2026.12.21.18 + APK v1.7: fix tu chuyen sang Link 4G moi (bat ca loi HTTP 530/502/404, kiem tra ngay khi mo app, uu tien tin nhan ts moi nhat)."
 }
