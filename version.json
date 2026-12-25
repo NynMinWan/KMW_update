@@ -1,10 +1,10 @@
 {
   "version": "2.0",
-  "apk_version": "2.5",
-  "apk_version_code": 17,
+  "apk_version": "2.6",
+  "apk_version_code": 18,
   "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.0/KMW.exe",
   "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.0/KMW_Remote.apk",
   "sha256": "89f5f5df746058d312dd64899997c38d3935fcc4aa5f594f7a66a35cf2d36d39",
-  "apk_sha256": "10d1ed2683c2ac08f27d46a808934a851bc51735758d1f8f61d69fd84c70c37e",
-  "notes": "APK v2.5: an WebView khi o man Standby de anh nen tran toan man hinh hien ro 100%, dong bo dong ho sat hon (5s)."
+  "apk_sha256": "e8adae74beb7b5c46536fdad7efb1c28ec601b05e14d935db9a9bd4eb7e59538",
+  "notes": "APK v2.6: bo popup tu bat, hien nut Cap nhat gon ngay trong man Standby va IP/PIN, tu don file APK tam sau khi cai, goi bang cai dat ngay tren nen app."
 }
