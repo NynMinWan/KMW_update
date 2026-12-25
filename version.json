@@ -1,10 +1,10 @@
 {
   "version": "2.0",
-  "apk_version": "2.6",
-  "apk_version_code": 18,
+  "apk_version": "2.7",
+  "apk_version_code": 19,
   "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.0/KMW.exe",
   "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.0/KMW_Remote.apk",
   "sha256": "89f5f5df746058d312dd64899997c38d3935fcc4aa5f594f7a66a35cf2d36d39",
-  "apk_sha256": "e8adae74beb7b5c46536fdad7efb1c28ec601b05e14d935db9a9bd4eb7e59538",
-  "notes": "APK v2.6: bo popup tu bat, hien nut Cap nhat gon ngay trong man Standby va IP/PIN, tu don file APK tam sau khi cai, goi bang cai dat ngay tren nen app."
+  "apk_sha256": "1cb0f824c11a9a307ff5c6250b0c244c6ee09c14b509645fb04d36237c0444b2",
+  "notes": "APK v2.7: bo dong ho/ngay, thay bang cum thuong hieu WANWAN KMW + quote giong ban PC (nhe hon vi bo vong lap dong ho)."
 }
