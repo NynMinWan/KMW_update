@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.25.3",
+  "version": "2026.12.25.4",
   "apk_version": "1.9",
   "apk_version_code": 10,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.25.3/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.25.3/KMW_Remote.apk",
-  "sha256": "99ec4a535fb773ab8e40e03c6168a11efb2ce008142a049dcb0a41b988cf838a",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.25.4/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.25.4/KMW_Remote.apk",
+  "sha256": "0e664bcb403fd6d67e3a7f034b684024cd39a92f1693beadb7207fe4eb2cbadb",
   "apk_sha256": "1390633802223f95d7d42f36006d4801650c8a47afa8f8406ef12afcdbf64eea",
-  "notes": "Toi uu toc do mo app: giam KMW.exe xuong 63.1MB, bo chan Google Fonts va tai anh song song."
+  "notes": "KMW.exe 1 file tu cache runtime lan dau: mo tuc thi (~0.12s handoff), khong giai nen lai moi lan mo."
 }
