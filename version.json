@@ -1,10 +1,10 @@
 {
-  "version": "2.3",
+  "version": "2.4",
   "apk_version": "2.8",
   "apk_version_code": 20,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.3/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.3/KMW_Remote.apk",
-  "sha256": "42ce30c07dffd3da07fb0e3d62944a70323476ae9e2ec704fdc5f576bba86eed",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.4/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.4/KMW_Remote.apk",
+  "sha256": "709e9da7f6c5c783fd4813140f53ed23ef5737128d0189d4af94c603db33f42e",
   "apk_sha256": "298010ae0034856b1c57371a0b1119052e9703fc906041028fa1e02804ea7731",
-  "notes": "Them man splash native den-vang HD (900x780) che sach khung den khi mo app PC, fade muot vao giao dien chinh."
+  "notes": "Can chinh man splash native khop tung pixel (884x741) va bo tron 4 goc giong het giao dien chinh."
 }
