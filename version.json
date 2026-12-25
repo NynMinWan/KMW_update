@@ -1,10 +1,10 @@
 {
   "version": "2.0",
-  "apk_version": "2.2",
-  "apk_version_code": 14,
+  "apk_version": "2.3",
+  "apk_version_code": 15,
   "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.0/KMW.exe",
   "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.0/KMW_Remote.apk",
   "sha256": "89f5f5df746058d312dd64899997c38d3935fcc4aa5f594f7a66a35cf2d36d39",
-  "apk_sha256": "f927f14793c28c4c48dfc726854fc915776ee2946b32fd3d3b90640cf1e58e9c",
-  "notes": "PC v2.0 + APK v2.2: man hinh cho Standby Radar + anh nen mo co san + dong ho Always-On + the Lan ket noi gan nhat + fix triet de khoang den."
+  "apk_sha256": "dea99d6e9d6789d222ff1c17412791cf6014ac62d6c671b5b9bd4268e80a1eac",
+  "notes": "PC v2.0 + APK v2.3: tich hop tu kiem tra & cap nhat APK trong app + chon anh nen mo ngay trong IP / PIN."
 }
