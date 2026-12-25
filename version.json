@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.25.5",
+  "version": "2026.12.25.6",
   "apk_version": "1.9",
   "apk_version_code": 10,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.25.5/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.25.5/KMW_Remote.apk",
-  "sha256": "28350a51f1a0175ba5b23b6991d14d643667d4918a641a908ce6317e98f4d7a6",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.25.6/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.25.6/KMW_Remote.apk",
+  "sha256": "dcc763067d267237a72a09e7e5447838ff888064e39261ea233172407d0a43e5",
   "apk_sha256": "1390633802223f95d7d42f36006d4801650c8a47afa8f8406ef12afcdbf64eea",
-  "notes": "Fix triet de tre 20s khi mo app va fix chop man hinh trang."
+  "notes": "Man hinh chao den-vang muot ma + can giua man hinh khi mo app."
 }
