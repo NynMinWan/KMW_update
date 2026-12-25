@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.25.7",
+  "version": "2026.12.25.8",
   "apk_version": "1.10",
   "apk_version_code": 11,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.25.7/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.25.7/KMW_Remote.apk",
-  "sha256": "523f91d78cef3554ad856292c59f33abff57cdfe5453e885c4c4c89b5d454d9e",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.25.8/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.25.8/KMW_Remote.apk",
+  "sha256": "afb19fdf537b4e9599f6723dd26bdeb2d4ae84dea6248a4a3d78681d99b8f1c5",
   "apk_sha256": "fe6c38eeabf3e8a9b052ee70d93984a2731d01cfcbf9f79e70b6e36268caf408",
-  "notes": "Nang cap tham my & do muot giao dien PC + Remote UI (ui-ux-pro-max + ponytail)."
+  "notes": "Tab CHANGE gon dep sieu muot: chia 2 sub-tab, tach card AI & Du bai, FILE LOCATIONS 1 dong."
 }
