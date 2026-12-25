@@ -1,10 +1,10 @@
 {
-  "version": "2.1",
+  "version": "2.2",
   "apk_version": "2.8",
   "apk_version_code": 20,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.1/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.1/KMW_Remote.apk",
-  "sha256": "92f78cdbf6ac078f6fb0433cce1bbf5b1fe92cd6121d4e7b3bebe36bc45dd3e6",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.2/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.2/KMW_Remote.apk",
+  "sha256": "f25635c9e9232b359b93b63d6ddaeb2384d32445b61fb8156dff14ef35519535",
   "apk_sha256": "298010ae0034856b1c57371a0b1119052e9703fc906041028fa1e02804ea7731",
-  "notes": "Dong bo tuc thi nut MO CUNG WIN va TAT MAY tu APK sang giao dien PC."
+  "notes": "Bo khung den 0.5s luc mo app PC: hien thang man chao den-vang muot ma."
 }
