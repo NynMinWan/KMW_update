@@ -1,10 +1,10 @@
 {
   "version": "2.0",
-  "apk_version": "2.3",
-  "apk_version_code": 15,
+  "apk_version": "2.4",
+  "apk_version_code": 16,
   "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.0/KMW.exe",
   "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.0/KMW_Remote.apk",
   "sha256": "89f5f5df746058d312dd64899997c38d3935fcc4aa5f594f7a66a35cf2d36d39",
-  "apk_sha256": "dea99d6e9d6789d222ff1c17412791cf6014ac62d6c671b5b9bd4268e80a1eac",
-  "notes": "PC v2.0 + APK v2.3: tich hop tu kiem tra & cap nhat APK trong app + chon anh nen mo ngay trong IP / PIN."
+  "apk_sha256": "c58a810ae8b2b4e8a9c037ab3e06adef7c5ea9bb29adf29b979ee76cf7b9e469",
+  "notes": "APK v2.4: anh nen mo hien ro dep hon (alpha 62%, giam lop den phu) va tran vien toan man hinh sau ca status bar + thanh tieu de + ho tro xoay anh EXIF."
 }
