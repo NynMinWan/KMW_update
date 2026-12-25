@@ -1,10 +1,10 @@
 {
-  "version": "2.4",
+  "version": "2.5",
   "apk_version": "2.8",
   "apk_version_code": 20,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.4/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.4/KMW_Remote.apk",
-  "sha256": "709e9da7f6c5c783fd4813140f53ed23ef5737128d0189d4af94c603db33f42e",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.5/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.5/KMW_Remote.apk",
+  "sha256": "d65c53c8436170cc895ba18b992b309b4ed3ac116ef5029f617a2de061e4984d",
   "apk_sha256": "298010ae0034856b1c57371a0b1119052e9703fc906041028fa1e02804ea7731",
-  "notes": "Can chinh man splash native khop tung pixel (884x741) va bo tron 4 goc giong het giao dien chinh."
+  "notes": "An icon taskbar trung cua splash de luc mo app chi con 1 icon duy nhat."
 }
