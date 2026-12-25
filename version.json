@@ -1,10 +1,10 @@
 {
   "version": "2.0",
-  "apk_version": "2.0",
-  "apk_version_code": 12,
+  "apk_version": "2.1",
+  "apk_version_code": 13,
   "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.0/KMW.exe",
   "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.0/KMW_Remote.apk",
   "sha256": "89f5f5df746058d312dd64899997c38d3935fcc4aa5f594f7a66a35cf2d36d39",
-  "apk_sha256": "be2f053d561d0ff983304c0f443d209d56175bdc7e99cd752329490372563e7f",
-  "notes": "Phien ban v2.0 (tu nay 2.1, 2.2...): lam dep toan dien APK v2.0 va Remote UI."
+  "apk_sha256": "7391508b95ab6b792b6045c3cd059bdad1d9bedd70dcc7829af77060d3f73821",
+  "notes": "PC v2.0 + APK v2.1: fix badge phien ban khong rot dong, them man hinh ket noi den-vang muot ma thay cho nen den trong."
 }
