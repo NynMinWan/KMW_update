@@ -1,10 +1,10 @@
 {
   "version": "2.0",
-  "apk_version": "2.4",
-  "apk_version_code": 16,
+  "apk_version": "2.5",
+  "apk_version_code": 17,
   "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.0/KMW.exe",
   "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.0/KMW_Remote.apk",
   "sha256": "89f5f5df746058d312dd64899997c38d3935fcc4aa5f594f7a66a35cf2d36d39",
-  "apk_sha256": "c58a810ae8b2b4e8a9c037ab3e06adef7c5ea9bb29adf29b979ee76cf7b9e469",
-  "notes": "APK v2.4: anh nen mo hien ro dep hon (alpha 62%, giam lop den phu) va tran vien toan man hinh sau ca status bar + thanh tieu de + ho tro xoay anh EXIF."
+  "apk_sha256": "10d1ed2683c2ac08f27d46a808934a851bc51735758d1f8f61d69fd84c70c37e",
+  "notes": "APK v2.5: an WebView khi o man Standby de anh nen tran toan man hinh hien ro 100%, dong bo dong ho sat hon (5s)."
 }
