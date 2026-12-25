@@ -1,10 +1,10 @@
 {
-  "version": "2.2",
+  "version": "2.3",
   "apk_version": "2.8",
   "apk_version_code": 20,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.2/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.2/KMW_Remote.apk",
-  "sha256": "f25635c9e9232b359b93b63d6ddaeb2384d32445b61fb8156dff14ef35519535",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.3/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.3/KMW_Remote.apk",
+  "sha256": "42ce30c07dffd3da07fb0e3d62944a70323476ae9e2ec704fdc5f576bba86eed",
   "apk_sha256": "298010ae0034856b1c57371a0b1119052e9703fc906041028fa1e02804ea7731",
-  "notes": "Bo khung den 0.5s luc mo app PC: hien thang man chao den-vang muot ma."
+  "notes": "Them man splash native den-vang HD (900x780) che sach khung den khi mo app PC, fade muot vao giao dien chinh."
 }
