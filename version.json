@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.25.1",
+  "version": "2026.12.25.2",
   "apk_version": "1.9",
   "apk_version_code": 10,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.25.1/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.25.1/KMW_Remote.apk",
-  "sha256": "f5c263d74b39c8ed9007f4269bc6cf22864ef4cb93e3f937f118abcff6f41c62",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.25.2/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.25.2/KMW_Remote.apk",
+  "sha256": "6da856255f52b72f6ef0f8f1ab42e67810beaee10f0a8ccc0677e2262c831dbe",
   "apk_sha256": "1390633802223f95d7d42f36006d4801650c8a47afa8f8406ef12afcdbf64eea",
-  "notes": "Doi icon moi cho KMW.exe (Explorer, cua so, taskbar)."
+  "notes": "Fix xuat Excel (.xlsx): doi 'Anh' thanh 'Ảnh' (co dau)."
 }
