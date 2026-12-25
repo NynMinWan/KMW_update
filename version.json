@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.25.8",
+  "version": "2026.12.25.9",
   "apk_version": "1.10",
   "apk_version_code": 11,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.25.8/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.25.8/KMW_Remote.apk",
-  "sha256": "afb19fdf537b4e9599f6723dd26bdeb2d4ae84dea6248a4a3d78681d99b8f1c5",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.25.9/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.25.9/KMW_Remote.apk",
+  "sha256": "6dbbd0604276ef103432ac250c6f4de4c6c987e42a59c24846b9916474389596",
   "apk_sha256": "fe6c38eeabf3e8a9b052ee70d93984a2731d01cfcbf9f79e70b6e36268caf408",
-  "notes": "Tab CHANGE gon dep sieu muot: chia 2 sub-tab, tach card AI & Du bai, FILE LOCATIONS 1 dong."
+  "notes": "Fix FILE LOCATIONS hien full ca 7 dong va day du duong dan."
 }
