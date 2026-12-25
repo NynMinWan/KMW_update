@@ -1,10 +1,10 @@
 {
   "version": "2026.12.25.6",
-  "apk_version": "1.9",
-  "apk_version_code": 10,
+  "apk_version": "1.10",
+  "apk_version_code": 11,
   "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.25.6/KMW.exe",
   "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2026.12.25.6/KMW_Remote.apk",
   "sha256": "dcc763067d267237a72a09e7e5447838ff888064e39261ea233172407d0a43e5",
-  "apk_sha256": "1390633802223f95d7d42f36006d4801650c8a47afa8f8406ef12afcdbf64eea",
-  "notes": "Man hinh chao den-vang muot ma + can giua man hinh khi mo app."
+  "apk_sha256": "fe6c38eeabf3e8a9b052ee70d93984a2731d01cfcbf9f79e70b6e36268caf408",
+  "notes": "PC v2026.12.25.6 + APK v1.10: them nut Tat app (dung chay ngam) ngay tren the mat ket noi."
 }
