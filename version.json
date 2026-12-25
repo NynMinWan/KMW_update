@@ -1,10 +1,10 @@
 {
   "version": "2.0",
-  "apk_version": "2.7",
-  "apk_version_code": 19,
+  "apk_version": "2.8",
+  "apk_version_code": 20,
   "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.0/KMW.exe",
   "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.0/KMW_Remote.apk",
   "sha256": "89f5f5df746058d312dd64899997c38d3935fcc4aa5f594f7a66a35cf2d36d39",
-  "apk_sha256": "1cb0f824c11a9a307ff5c6250b0c244c6ee09c14b509645fb04d36237c0444b2",
-  "notes": "APK v2.7: bo dong ho/ngay, thay bang cum thuong hieu WANWAN KMW + quote giong ban PC (nhe hon vi bo vong lap dong ho)."
+  "apk_sha256": "298010ae0034856b1c57371a0b1119052e9703fc906041028fa1e02804ea7731",
+  "notes": "APK v2.8: lien mach thanh trang thai voi thanh tieu de (het duong cat), thu gon nhe va them scroll de nut Tat app hien tron 100%."
 }
