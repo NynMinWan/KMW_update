@@ -1,10 +1,10 @@
 {
   "version": "2.5",
-  "apk_version": "2.8",
-  "apk_version_code": 20,
+  "apk_version": "2.9",
+  "apk_version_code": 21,
   "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.5/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.5/KMW_Remote.apk",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/apk-v2.9/KMW_Remote.apk",
   "sha256": "d65c53c8436170cc895ba18b992b309b4ed3ac116ef5029f617a2de061e4984d",
-  "apk_sha256": "298010ae0034856b1c57371a0b1119052e9703fc906041028fa1e02804ea7731",
-  "notes": "An icon taskbar trung cua splash de luc mo app chi con 1 icon duy nhat."
+  "apk_sha256": "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
+  "notes": "APK v2.9: Splash Android 12+ nen den, chan man den 4s va them splash den-vang dong bo PC."
 }
