@@ -1,10 +1,10 @@
 {
-  "version": "2.10",
+  "version": "2.11",
   "apk_version": "2.9",
   "apk_version_code": 21,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.10/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.10/KMW_Remote.apk",
-  "sha256": "5be7ece20cae2804b233d26c51a19038625c0a2fb857a722e22b94ecc06ac784",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.11/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.11/KMW_Remote.apk",
+  "sha256": "2b54ad40973d6432328d3a11100b8baf9ee40124f0befd316d331f275b39d859",
   "apk_sha256": "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-  "notes": "KMW v2.10: An thanh cuon doc/ngang khi chup anh, chong trung anh/tieu de/thoi luong va khop cot Reach=-- / Luot xem / Nguoi xem."
+  "notes": "KMW v2.11: Fix loi interrupted navigation khi chuyen Page check De xuat va toi uu cuon tim bai CMT."
 }
