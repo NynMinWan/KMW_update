@@ -1,10 +1,10 @@
 {
-  "version": "2.14",
+  "version": "2.15",
   "apk_version": "2.9",
   "apk_version_code": 21,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.14/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.14/KMW_Remote.apk",
-  "sha256": "84fee5d12a7a08d360e18cdbb2bf1ea8c4bc6f621342db2c302707194171fcb2",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.15/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.15/KMW_Remote.apk",
+  "sha256": "f6d00fcbc0601df438aeadb2ade40e8ac3724266319c39d147497f0fa07405f6",
   "apk_sha256": "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-  "notes": "KMW v2.14: Fix doi dung Page khi check De xuat qua menu Avatar goc phai -> Xem tat ca trang ca nhan bang click chuot that."
+  "notes": "KMW v2.15: Xoa CMT cu xong tu dong CMT link moi kem anh cho bai Da dang; them nut Tat Laptop & App tren APK (remote_ui.html)."
 }
