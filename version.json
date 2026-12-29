@@ -1,10 +1,10 @@
 {
-  "version": "2.9",
+  "version": "2.10",
   "apk_version": "2.9",
   "apk_version_code": 21,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.9/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.9/KMW_Remote.apk",
-  "sha256": "b4a84da8557799c7e257092b0f04be4decda3311595e07bc5f397d20dcf33fc6",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.10/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.10/KMW_Remote.apk",
+  "sha256": "5be7ece20cae2804b233d26c51a19038625c0a2fb857a722e22b94ecc06ac784",
   "apk_sha256": "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-  "notes": "KMW v2.9: Auto Fake 7 khung thong minh trong ca REPORT & CHECK (giu bai that, tu nhan dien thg/Thang, chen dung vi tri thieu) roi gui Chat Box."
+  "notes": "KMW v2.10: An thanh cuon doc/ngang khi chup anh, chong trung anh/tieu de/thoi luong va khop cot Reach=-- / Luot xem / Nguoi xem."
 }
