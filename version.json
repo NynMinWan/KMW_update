@@ -1,10 +1,10 @@
 {
-  "version": "2.15",
+  "version": "2.16",
   "apk_version": "2.9",
   "apk_version_code": 21,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.15/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.15/KMW_Remote.apk",
-  "sha256": "f6d00fcbc0601df438aeadb2ade40e8ac3724266319c39d147497f0fa07405f6",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.16/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.16/KMW_Remote.apk",
+  "sha256": "48a8b3fd34ac366a97efd2ff4d4ceab3aa7bb6661b867e48d83b5954951cb38e",
   "apk_sha256": "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-  "notes": "KMW v2.15: Xoa CMT cu xong tu dong CMT link moi kem anh cho bai Da dang; them nut Tat Laptop & App tren APK (remote_ui.html)."
+  "notes": "KMW v2.16: Gop file log cung ngay theo khung gio de khong sot link khi CMT lai, fix tham so Playwright o Xoa & CMT lai Da dang, va fallback xoa CMT Video qua Facebook."
 }
