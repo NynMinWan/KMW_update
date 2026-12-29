@@ -1,10 +1,10 @@
 {
-  "version": "2.12",
+  "version": "2.13",
   "apk_version": "2.9",
   "apk_version_code": 21,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.12/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.12/KMW_Remote.apk",
-  "sha256": "ce661a3b38c4247c3b4cf02d2b00e6bb92206cf6e713e23823bd36d611471e01",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.13/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.13/KMW_Remote.apk",
+  "sha256": "c1eb4815584b7a3ebf18a8056535ffc3d678fd7a564e384b72c6a4259c098479",
   "apk_sha256": "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-  "notes": "KMW v2.12: CHECK BAO bat buoc bai viet phai la tieng Hungary, loai bo bai tieng Anh / ngon ngu khac."
+  "notes": "KMW v2.13: Fix XOA VIDEO AI LOI nhan dung Page chi co PROFILE DIR chua co PAGE ID va canh bao ro file thieu PROFILE DIR."
 }
