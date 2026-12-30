@@ -1,10 +1,10 @@
 {
-  "version": "2.20",
+  "version": "2.21",
   "apk_version": "2.9",
   "apk_version_code": 21,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.20/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.20/KMW_Remote.apk",
-  "sha256": "c9839f1b3f59fd5d52e211f6ea5234e484de6ebad68f99dfff0fa82d64d1ea0c",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.21/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.21/KMW_Remote.apk",
+  "sha256": "995cf7c6625ddf6534b0ec93cc72c93ddc59393861811543a04b2a46b219870b",
   "apk_sha256": "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-  "notes": "KMW v2.20: Bo thanh canh bao --no-sandbox khi mo Brave ma van giu an webdriver va gian nhip."
+  "notes": "KMW v2.21: Fix tu dong doi dung danh tinh Page khi CMT tren Reels/Post cho cac Page dung chung Profile FB."
 }
