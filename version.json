@@ -1,10 +1,10 @@
 {
-  "version": "2.24",
+  "version": "2.25",
   "apk_version": "2.9",
   "apk_version_code": 21,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.24/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.24/KMW_Remote.apk",
-  "sha256": "a5fd900cf3c1e014088f468d3891af2483fb976d441060567889aa29c266def1",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.25/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.25/KMW_Remote.apk",
+  "sha256": "8a1c970bee89301023931f96a637f9e433ad6687d994f3ad1489e54fa62fe059",
   "apk_sha256": "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-  "notes": "KMW v2.24: Xoa han thanh canh bao co --disable-blink-features=AutomationControlled tren Brave."
+  "notes": "KMW v2.25: Dua bai 23:05 ngay muc tieu len sat hang dau bang ngay ca khi Page moi chua co bai ngay cu hon."
 }
