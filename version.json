@@ -1,10 +1,10 @@
 {
-  "version": "2.19",
+  "version": "2.20",
   "apk_version": "2.9",
   "apk_version_code": 21,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.19/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.19/KMW_Remote.apk",
-  "sha256": "43f9cec41947f1c088c9758b5fb76d7660870458d13294cf746a8899edc8c8b7",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.20/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.20/KMW_Remote.apk",
+  "sha256": "c9839f1b3f59fd5d52e211f6ea5234e484de6ebad68f99dfff0fa82d64d1ea0c",
   "apk_sha256": "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-  "notes": "KMW v2.19: Chinh co mo Brave an webdriver va them gian nhip ngau nhien giong nguoi that khi CMT/xoa CMT va doi Page."
+  "notes": "KMW v2.20: Bo thanh canh bao --no-sandbox khi mo Brave ma van giu an webdriver va gian nhip."
 }
