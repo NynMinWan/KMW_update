@@ -1,10 +1,10 @@
 {
-  "version": "2.25",
+  "version": "2.26",
   "apk_version": "2.9",
   "apk_version_code": 21,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.25/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.25/KMW_Remote.apk",
-  "sha256": "8a1c970bee89301023931f96a637f9e433ad6687d994f3ad1489e54fa62fe059",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.26/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.26/KMW_Remote.apk",
+  "sha256": "dfbabba91376ed3b7f6ceae22c7a57354eb22bfc047af8be0ab9da7f47d904e6",
   "apk_sha256": "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-  "notes": "KMW v2.25: Dua bai 23:05 ngay muc tieu len sat hang dau bang ngay ca khi Page moi chua co bai ngay cu hon."
+  "notes": "KMW v2.26: Giu nguyen Profile Dir da luu sau khi mo lai hoac update."
 }
