@@ -1,10 +1,10 @@
 {
-  "version": "2.18",
+  "version": "2.19",
   "apk_version": "2.9",
   "apk_version_code": 21,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.18/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.18/KMW_Remote.apk",
-  "sha256": "b5687d5ecf096ab5e79195a1a301278dfc445ceef33679f19a2000a11d10c744",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.19/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.19/KMW_Remote.apk",
+  "sha256": "43f9cec41947f1c088c9758b5fb76d7660870458d13294cf746a8899edc8c8b7",
   "apk_sha256": "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-  "notes": "KMW v2.18: Tu dong gan ?utm_source=im (bai Anh) va ?utm_source=re (bai Reels/Video) cho link bai web."
+  "notes": "KMW v2.19: Chinh co mo Brave an webdriver va them gian nhip ngau nhien giong nguoi that khi CMT/xoa CMT va doi Page."
 }
