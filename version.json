@@ -1,10 +1,10 @@
 {
-  "version": "2.22",
+  "version": "2.23",
   "apk_version": "2.9",
   "apk_version_code": 21,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.22/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.22/KMW_Remote.apk",
-  "sha256": "1f5e675bfaf057a10c71a135e8aa8b2b478088b9017a1adce67e8b4a675c4f25",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.23/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.23/KMW_Remote.apk",
+  "sha256": "57f22409168ef06f4399ab27b25ff2d36533aa7908f2968511002df177975515",
   "apk_sha256": "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-  "notes": "KMW v2.22: Sua loi Meta xep ngay 30 o duoi ngay 29 khi chup anh REPORT/CHECK."
+  "notes": "KMW v2.23: Chuan hoa thu tu giam dan va suy ra dung nam qua giao thua 31/12 <-> 01/01."
 }
