@@ -1,10 +1,10 @@
 {
-  "version": "2.21",
+  "version": "2.22",
   "apk_version": "2.9",
   "apk_version_code": 21,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.21/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.21/KMW_Remote.apk",
-  "sha256": "995cf7c6625ddf6534b0ec93cc72c93ddc59393861811543a04b2a46b219870b",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.22/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.22/KMW_Remote.apk",
+  "sha256": "1f5e675bfaf057a10c71a135e8aa8b2b478088b9017a1adce67e8b4a675c4f25",
   "apk_sha256": "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-  "notes": "KMW v2.21: Fix tu dong doi dung danh tinh Page khi CMT tren Reels/Post cho cac Page dung chung Profile FB."
+  "notes": "KMW v2.22: Sua loi Meta xep ngay 30 o duoi ngay 29 khi chup anh REPORT/CHECK."
 }
