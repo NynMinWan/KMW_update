@@ -1,10 +1,10 @@
 {
-  "version": "2.17",
+  "version": "2.18",
   "apk_version": "2.9",
   "apk_version_code": 21,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.17/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.17/KMW_Remote.apk",
-  "sha256": "cd3e467108dfe76d472ce55a49a1586cdfadced8d8c25cd27461e57b9bdfdbd4",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.18/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.18/KMW_Remote.apk",
+  "sha256": "b5687d5ecf096ab5e79195a1a301278dfc445ceef33679f19a2000a11d10c744",
   "apk_sha256": "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-  "notes": "KMW v2.17: Fix nut Tat Laptop & App tren APK de Windows nhan lenh shutdown ngay trong app --noconsole."
+  "notes": "KMW v2.18: Tu dong gan ?utm_source=im (bai Anh) va ?utm_source=re (bai Reels/Video) cho link bai web."
 }
