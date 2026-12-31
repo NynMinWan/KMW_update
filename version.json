@@ -1,10 +1,10 @@
 {
-  "version": "2.27",
-  "apk_version": "2.9",
-  "apk_version_code": 21,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.27/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.27/KMW_Remote.apk",
-  "sha256": "24a5f9b93dcd42aede34f52d1b42aaee1002e8b13037b9417a8c7292bfdcf7b8",
-  "apk_sha256": "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-  "notes": "KMW v2.27: Tang toc CHECK BAO (HTTP 4 luong + Playwright) va TAO/FIX BAO + CHANGE (WP REST API co fallback giao dien)."
+    "version":  "2.28",
+    "apk_version":  "2.9",
+    "apk_version_code":  21,
+    "url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.28/KMW.exe",
+    "apk_url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.28/KMW_Remote.apk",
+    "sha256":  "6de9f403d57d9f01face039cefe87b1d994b7bfac51237370887dd7880fb8779",
+    "apk_sha256":  "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
+    "notes":  "KMW v2.28: Hien bang tien do live tren Brave khi dang WP REST API va cong gop cac trang phan trang (/2/) khi CHECK BAO."
 }
