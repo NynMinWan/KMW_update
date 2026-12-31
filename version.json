@@ -1,10 +1,10 @@
 {
-  "version": "2.26",
+  "version": "2.27",
   "apk_version": "2.9",
   "apk_version_code": 21,
-  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.26/KMW.exe",
-  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.26/KMW_Remote.apk",
-  "sha256": "dfbabba91376ed3b7f6ceae22c7a57354eb22bfc047af8be0ab9da7f47d904e6",
+  "url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.27/KMW.exe",
+  "apk_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.27/KMW_Remote.apk",
+  "sha256": "24a5f9b93dcd42aede34f52d1b42aaee1002e8b13037b9417a8c7292bfdcf7b8",
   "apk_sha256": "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-  "notes": "KMW v2.26: Giu nguyen Profile Dir da luu sau khi mo lai hoac update."
+  "notes": "KMW v2.27: Tang toc CHECK BAO (HTTP 4 luong + Playwright) va TAO/FIX BAO + CHANGE (WP REST API co fallback giao dien)."
 }
