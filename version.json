@@ -1,6 +1,6 @@
 {
-  "version": "2.47",
-  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.47/KMW.exe",
-  "sha256": "5fe88b62e8334cb451b619a50e4c4bd366a7e1984142d0cf51fb7d76cfd22d38",
-  "notes": "Fix loi font tieng Viet (loai bo Google Fonts Inter split-subset, dung Segoe UI dong bo toan app)"
+  "version": "2.48",
+  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.48/KMW.exe",
+  "sha256": "218cd0620c2bb1c9704c3c73fe7adb42d154fdb7ba737cdd90f94ddd21f2babc",
+  "notes": "Them full dan meme aespa bay tung tang + nhom Drama co vu goc phai tren WordPress khi Fix Bao"
 }
