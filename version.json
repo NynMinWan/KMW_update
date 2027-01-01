@@ -1,10 +1,10 @@
 {
-    "version":  "2.34",
+    "version":  "2.35",
     "apk_version":  "2.9",
     "apk_version_code":  21,
-    "url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.34/KMW.exe",
-    "apk_url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.34/KMW_Remote.apk",
-    "sha256":  "9695ee5521f9143354616f706b0a8892f069e4fe2dfc0c3ed5fa4f89b2fbffeb",
+    "url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.35/KMW.exe",
+    "apk_url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.35/KMW_Remote.apk",
+    "sha256":  "81ca4376f88ad73b68a7188d0bf8f3b33bab61c39e8327ec9e11fdff20009ff0",
     "apk_sha256":  "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-    "notes":  "KMW v2.34: Doi animation khoi dong thanh con chim nhay di tu phai sang trai vong lap kem bong vang tren card Vang Den."
+    "notes":  "KMW v2.35: Giu lai man hinh cho WANWAN CHECKCMT 900x780 Vang Den noi tiep ngay sau card Discord check update (300x348 con chim di phai sang trai)."
 }
