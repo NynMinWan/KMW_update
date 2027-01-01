@@ -1,10 +1,10 @@
 {
-    "version":  "2.33",
+    "version":  "2.34",
     "apk_version":  "2.9",
     "apk_version_code":  21,
-    "url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.33/KMW.exe",
-    "apk_url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.33/KMW_Remote.apk",
-    "sha256":  "746284c1a993efbf7240f01c273ea505c8cd8fffdb41fcef792b025912b69e82",
+    "url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.34/KMW.exe",
+    "apk_url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.34/KMW_Remote.apk",
+    "sha256":  "9695ee5521f9143354616f706b0a8892f069e4fe2dfc0c3ed5fa4f89b2fbffeb",
     "apk_sha256":  "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-    "notes":  "KMW v2.33: Giao dien Vang Den obsidian cho card khoi dong kieu Discord (Checking for updates -\u003e Downloading/Updating -\u003e Starting...)."
+    "notes":  "KMW v2.34: Doi animation khoi dong thanh con chim nhay di tu phai sang trai vong lap kem bong vang tren card Vang Den."
 }
