@@ -1,10 +1,10 @@
 {
-    "version":  "2.30",
+    "version":  "2.31",
     "apk_version":  "2.9",
     "apk_version_code":  21,
-    "url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.30/KMW.exe",
-    "apk_url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.30/KMW_Remote.apk",
-    "sha256":  "556e6cb2f34485655e0059ae8ba0548fb65d4876fbe5f9a965318a8a1c4cee13",
+    "url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.31/KMW.exe",
+    "apk_url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.31/KMW_Remote.apk",
+    "sha256":  "6554a951231dcc67b9ae4e0ac21aede421be9e863dea4214298896062f716f08",
     "apk_sha256":  "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-    "notes":  "KMW v2.30: Mo rong khoi phuc khung gio HH:MM cho ca tab Bai da dang (vi du: 31 Thang 12, 2026) trong CHECK, REPORT, CMT, DEL_PUB, Auto Fake va Sort ngay giam dan."
+    "notes":  "KMW v2.31: Them animation kieu Discord khi mo app — tu dong kiem tra phien ban moi (~0.2s) va tu tai/cai dat ngay neu co ban cap nhat."
 }
