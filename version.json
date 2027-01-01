@@ -1,10 +1,10 @@
 {
-    "version":  "2.32",
+    "version":  "2.33",
     "apk_version":  "2.9",
     "apk_version_code":  21,
-    "url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.32/KMW.exe",
-    "apk_url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.32/KMW_Remote.apk",
-    "sha256":  "94e9355eade69305c4f354cc4dd6f8208eb79d7c10a626d9ed5b593b3d241612",
+    "url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.33/KMW.exe",
+    "apk_url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.33/KMW_Remote.apk",
+    "sha256":  "746284c1a993efbf7240f01c273ea505c8cd8fffdb41fcef792b025912b69e82",
     "apk_sha256":  "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-    "notes":  "KMW v2.32: Hoat dong chuan nhu Discord — chi mo cua so nho 300x348 quay icon (Checking for updates -\u003e Downloading/Updating -\u003e Starting...), roi moi mo cua so chinh."
+    "notes":  "KMW v2.33: Giao dien Vang Den obsidian cho card khoi dong kieu Discord (Checking for updates -\u003e Downloading/Updating -\u003e Starting...)."
 }
