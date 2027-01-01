@@ -1,10 +1,10 @@
 {
-    "version":  "2.35",
+    "version":  "2.36",
     "apk_version":  "2.9",
     "apk_version_code":  21,
-    "url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.35/KMW.exe",
-    "apk_url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.35/KMW_Remote.apk",
-    "sha256":  "81ca4376f88ad73b68a7188d0bf8f3b33bab61c39e8327ec9e11fdff20009ff0",
+    "url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.36/KMW.exe",
+    "apk_url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.36/KMW_Remote.apk",
+    "sha256":  "996fefc158873d27235c02472576749814f590e360353589ad9458b369d379da",
     "apk_sha256":  "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-    "notes":  "KMW v2.35: Giu lai man hinh cho WANWAN CHECKCMT 900x780 Vang Den noi tiep ngay sau card Discord check update (300x348 con chim di phai sang trai)."
+    "notes":  "KMW v2.36: Dong bo toan bo giao dien Update (pill phien ban, popup xac nhan, nut Tai \u0026 Cap nhat, thanh tien do shimmer) sang mau Vang Den."
 }
