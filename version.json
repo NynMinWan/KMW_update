@@ -1,10 +1,10 @@
 {
-    "version":  "2.29",
+    "version":  "2.30",
     "apk_version":  "2.9",
     "apk_version_code":  21,
-    "url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.29/KMW.exe",
-    "apk_url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.29/KMW_Remote.apk",
-    "sha256":  "4c20be3b19dd4170b494117672df9aa78c70f7ddc6b33176931a597b80988bfd",
+    "url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.30/KMW.exe",
+    "apk_url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.30/KMW_Remote.apk",
+    "sha256":  "556e6cb2f34485655e0059ae8ba0548fb65d4876fbe5f9a965318a8a1c4cee13",
     "apk_sha256":  "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-    "notes":  "KMW v2.29: Tu dong khoi phuc khung gio HH:MM tu Meta React TofuDateTime khi trang Da len lich chi hien ngay va nam (vd: 2 Thang 1, 2027)."
+    "notes":  "KMW v2.30: Mo rong khoi phuc khung gio HH:MM cho ca tab Bai da dang (vi du: 31 Thang 12, 2026) trong CHECK, REPORT, CMT, DEL_PUB, Auto Fake va Sort ngay giam dan."
 }
