@@ -1,6 +1,6 @@
 {
-  "version": "2.44",
-  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.44/KMW.exe",
-  "sha256": "3fc27ef569e5f02a7e982302dc97d61c1f16ce10b7457901ba5f3784ba31b8a8",
-  "notes": "Them dan chim se bay tung tang vui nhon tren giao dien WordPress khi Fix Bao / Tao Bao"
+  "version": "2.45",
+  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.45/KMW.exe",
+  "sha256": "1feba8297749e9168ff730f5579c4f0cb948a192b575eb4132217715c4692c61",
+  "notes": "Lam diu toan bo bang mau pha & vien/glow (het choi neon)"
 }
