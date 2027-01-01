@@ -1,6 +1,6 @@
 {
-  "version": "2.40",
-  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.40/KMW.exe",
-  "sha256": "38924fffd36188a59b4f4ababe7859d5ae23d1e6a045f9b35e0e8bc128f6aead",
-  "notes": "Fix HTTP 404 khi auto-update (download_url chuan GitHub Release) + doc gio thuc (HH:MM) o tab Da dang & cuon muot CMT/DEL_PUB"
+  "version": "2.41",
+  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.41/KMW.exe",
+  "sha256": "7844af6bbe1d9f414595e0c70b0bb9cfd7bdcb216144b1a66bc6138fc27a28ca",
+  "notes": "Tuy chinh Avatar, Banner & chu hien thi (sieu nhe, luu BraveConfigs.ini)"
 }
