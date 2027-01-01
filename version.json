@@ -1,6 +1,6 @@
 {
-  "version": "2.39",
-  "download_url": "KMW.exe",
-  "sha256": "a658de877d6e16f7ea1548c30f168869f8e3d043e8a62fab48b2e5eede5ceefc",
-  "notes": "Fix doc gio thuc (HH:MM) o tab Da dang (Relay store), boundary khop gio 0:05 & cuon muot CMT/DEL_PUB"
+  "version": "2.40",
+  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.40/KMW.exe",
+  "sha256": "38924fffd36188a59b4f4ababe7859d5ae23d1e6a045f9b35e0e8bc128f6aead",
+  "notes": "Fix HTTP 404 khi auto-update (download_url chuan GitHub Release) + doc gio thuc (HH:MM) o tab Da dang & cuon muot CMT/DEL_PUB"
 }
