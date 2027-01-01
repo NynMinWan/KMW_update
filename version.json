@@ -1,6 +1,6 @@
 {
-  "version": "2.43",
-  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.43/KMW.exe",
-  "sha256": "461253c5a2645c1e4a8317d5f7d2976ff9a401ce680a2097259405dfa4adc90b",
-  "notes": "An nut Tuy chinh trong khung Profile (giu nut bang mau o thanh tieu de)"
+  "version": "2.44",
+  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.44/KMW.exe",
+  "sha256": "3fc27ef569e5f02a7e982302dc97d61c1f16ce10b7457901ba5f3784ba31b8a8",
+  "notes": "Them dan chim se bay tung tang vui nhon tren giao dien WordPress khi Fix Bao / Tao Bao"
 }
