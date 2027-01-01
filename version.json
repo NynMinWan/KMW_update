@@ -1,10 +1,10 @@
 {
-    "version":  "2.36",
+    "version":  "2.37",
     "apk_version":  "2.9",
     "apk_version_code":  21,
-    "url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.36/KMW.exe",
-    "apk_url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.36/KMW_Remote.apk",
-    "sha256":  "996fefc158873d27235c02472576749814f590e360353589ad9458b369d379da",
+    "url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.37/KMW.exe",
+    "apk_url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.37/KMW_Remote.apk",
+    "sha256":  "1620201b9a4dbc44e2f8c954b033e5a49227f25c464864118dafa71f621996ea",
     "apk_sha256":  "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-    "notes":  "KMW v2.36: Dong bo toan bo giao dien Update (pill phien ban, popup xac nhan, nut Tai \u0026 Cap nhat, thanh tien do shimmer) sang mau Vang Den."
+    "notes":  "KMW v2.37: Check ban moi tuc thi qua GitHub /releases/latest (bo qua cache 5 phut CDN), tat nhay den luc chuyen splash -\u003e app, va dong bo mau Vang Den cho toan bo modal Update."
 }
