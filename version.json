@@ -1,6 +1,6 @@
 {
-  "version": "2.52",
-  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.52/KMW.exe",
-  "sha256": "71fc895db32827b907ac49492cc6f3ce4d190afa7ed3f4563d493dd4c7325b45",
-  "notes": "Chuan hoa toc do bay/nhay meme theo thoi gian thuc (dt), chong phi nhanh tren man hinh 120Hz/144Hz"
+  "version": "2.53",
+  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.53/KMW.exe",
+  "sha256": "c0ee632035b24feff417e0ed1921598ab55ff336d36cdd093ea7caf29543178e",
+  "notes": "Nang cap bo tron noi dung WP (shuffle-bag tieu de/bai, tron doan khong trung mo bai, giu do dai chuan ~9.6k-11k theo CHECK BAO)"
 }
