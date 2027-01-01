@@ -1,10 +1,10 @@
 {
-    "version":  "2.31",
+    "version":  "2.32",
     "apk_version":  "2.9",
     "apk_version_code":  21,
-    "url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.31/KMW.exe",
-    "apk_url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.31/KMW_Remote.apk",
-    "sha256":  "6554a951231dcc67b9ae4e0ac21aede421be9e863dea4214298896062f716f08",
+    "url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.32/KMW.exe",
+    "apk_url":  "https://github.com/NynMinWan/KMW_update/releases/download/v2.32/KMW_Remote.apk",
+    "sha256":  "94e9355eade69305c4f354cc4dd6f8208eb79d7c10a626d9ed5b593b3d241612",
     "apk_sha256":  "9eff0782273e97268751ed0226c4274f2b453aae070ef57eff5bcffe14519c1e",
-    "notes":  "KMW v2.31: Them animation kieu Discord khi mo app — tu dong kiem tra phien ban moi (~0.2s) va tu tai/cai dat ngay neu co ban cap nhat."
+    "notes":  "KMW v2.32: Hoat dong chuan nhu Discord — chi mo cua so nho 300x348 quay icon (Checking for updates -\u003e Downloading/Updating -\u003e Starting...), roi moi mo cua so chinh."
 }
