@@ -1,6 +1,6 @@
 {
-  "version": "2.45",
-  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.45/KMW.exe",
-  "sha256": "1feba8297749e9168ff730f5579c4f0cb948a192b575eb4132217715c4692c61",
-  "notes": "Lam diu toan bo bang mau pha & vien/glow (het choi neon)"
+  "version": "2.46",
+  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.46/KMW.exe",
+  "sha256": "3f8d440ad28378aa16c2f4a4e5352b4a6b8db1c24b00fa56a48b4d131ef4fbd1",
+  "notes": "Fix CMT ghi nham lich su khi gui xit & chan quet nham link ngoai vung binh luan"
 }
