@@ -1,6 +1,6 @@
 {
-  "version": "2.46",
-  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.46/KMW.exe",
-  "sha256": "3f8d440ad28378aa16c2f4a4e5352b4a6b8db1c24b00fa56a48b4d131ef4fbd1",
-  "notes": "Fix CMT ghi nham lich su khi gui xit & chan quet nham link ngoai vung binh luan"
+  "version": "2.47",
+  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.47/KMW.exe",
+  "sha256": "5fe88b62e8334cb451b619a50e4c4bd366a7e1984142d0cf51fb7d76cfd22d38",
+  "notes": "Fix loi font tieng Viet (loai bo Google Fonts Inter split-subset, dung Segoe UI dong bo toan app)"
 }
