@@ -1,6 +1,6 @@
 {
-  "version": "2.42",
-  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.42/KMW.exe",
-  "sha256": "6ec82e3175bf1365006ad7d820bfd32401858331b87fe2e2add91ef800383573",
-  "notes": "Doi mau pha doi (Dual-Tone Themes) dong bo toan bo app, Splash, Modal & Remote UI"
+  "version": "2.43",
+  "download_url": "https://github.com/NynMinWan/KMW_update/releases/download/v2.43/KMW.exe",
+  "sha256": "461253c5a2645c1e4a8317d5f7d2976ff9a401ce680a2097259405dfa4adc90b",
+  "notes": "An nut Tuy chinh trong khung Profile (giu nut bang mau o thanh tieu de)"
 }
